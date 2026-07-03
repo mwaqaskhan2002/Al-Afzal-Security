@@ -1,0 +1,461 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fonts */
+
+.poppins-600 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    /* font-style: medium; */
+}
+
+.poppins-500 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: medium;
+}
+
+.poppins-400 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: medium;
+}
+
+.outline *{
+    border: 1px solid rgb(0, 0, 0);
+}
+
+
+/* Buttons */
+
+.btn.get-a-quote-btn {
+    background-color: rgba(176, 42, 48, 1) !important; 
+    color: rgba(255, 255, 255, 1) !important;          
+    border: 1px solid black;       
+    border-radius: 4px;                                
+    font-size: 13px;
+    line-height: 20px;
+    transition: background-color 0.2s ease;
+
+}
+
+.btn.get-a-quote-btn:hover {
+    background-color: rgba(140, 32, 37, 1) !important; 
+    color: #ffffff !important;
+    border-color: transparent;
+}
+
+.btn.join-our-team-btn {
+    background-color: rgba(176, 42, 48, 1) !important; 
+    color: rgba(255, 255, 255, 1) !important;          
+    border: 1px solid black; 
+    border-radius: 4px;                                     
+    font-size: 13px;
+    line-height: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.btn.join-our-team-btn:hover {
+    background-color: rgba(140, 32, 37, 1) !important; 
+    color: #ffffff !important;
+    border-color: transparent;
+}
+
+.btn.get-quote-btn {
+    color: rgba(176, 42, 48, 1) !important; 
+    background-color: rgba(255, 255, 255, 1) !important;          
+    border: 1px solid black;                                       
+    font-size: 13px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.btn.more-services-btn {
+    background-color: rgba(176, 42, 48, 1) !important; 
+    color: rgba(255, 255, 255, 1) !important;          
+    border: 1px solid black;                                      
+    font-size: 13px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.btn.more-services-btn:hover {
+    background-color: rgba(140, 32, 37, 1) !important; 
+    color: #ffffff !important;
+    border-color: transparent;
+}
+
+
+
+
+/* Bg-Image Section */
+.bg-images{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Top Bar */
+.top-bar-contact {
+    background-color: rgba(68, 200, 245, 1);
+    color: black;
+    font-size: 11px;
+    line-height: 24px;
+}
+
+ .contact-left a {
+    font-size: 11px;
+    line-height: 20px; 
+    color: rgba(0, 0, 0, 1);
+}
+
+.contact-right a{
+    color: rgba(0, 0, 0, 1);
+    font-size: 12px;
+} 
+
+
+.main-bar-menus .nav-link {
+    color: rgba(68, 200, 245, 1);
+    font-size: 15px;
+    line-height: 15px;
+    /* letter-spacing: 0.5px; */
+}
+.main-bar-menus .nav-link:hover {
+    color: black;
+}
+
+.main-bar-menus .nav-link .dropdown-toggle::after{
+    font-size: smaller;
+    margin-top: 50px;
+}
+
+
+
+
+/* Hero Section  */
+
+/* .hero-section {
+    background-color: #000; 
+} */
+
+.hero-section-overlay{
+   background: linear-gradient(to right, rgba(0, 0, 0, 0.39), rgba(0, 0, 0, 0));
+}
+
+.hero-content-layer {
+    z-index: 2;
+    color: #ffffff;
+}
+
+.hero-section-content h2 {
+    /* line-height: 20px; */
+    letter-spacing: 1px;
+    /* font-size: clamp(2.1875rem, -0.2454rem + 3.9241vw, 3.28625rem); */
+    font-size: clamp(1.50rem, 0.9196rem + 1.3393vw, 2.125rem);
+}
+
+/* Protect Your Site Section Start */
+
+.protect-your-site-section-content h2{
+    font-size: 33px;
+}
+
+.protect-your-site-section-content p{
+    font-size: clamp(0.6875rem, 0.5491rem + 0.2232vw, 0.75rem);
+    line-height: 20px;
+}
+
+.protect-your-site-section-content h3{
+    font-size: 25px;
+}
+
+.feature-item p {
+    font-size: clamp(0.6875rem, 0.5491rem + 0.2232vw, 0.75rem);
+}
+
+.corner-logo-badge {
+    margin-bottom: -20px; 
+    margin-right: -15px;  
+}
+
+
+.floating-logo {
+    /* width: 90px;  */
+    width: calc(clamp(4.063rem, 6.127vw + 2.684rem, 5.625rem));
+    height: auto;
+    object-fit: cover;
+    pointer-events: none; 
+}
+
+@media (min-width: 768px) {
+    .corner-logo-badge {
+        margin-bottom: -45px;
+        margin-right: -45px;   
+    }
+    
+    .floating-logo {
+        width: 110px; 
+        
+    }
+}
+
+
+
+.custom-service-card {
+    background-color: rgba(249, 249, 249, 1);
+    border-radius: 19px;               
+}
+.custom-service-card-2 {
+    background: url(images/service-card-2-image.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    border-radius: 19px;  
+    color: white;             
+}
+
+.security-card-services-text h2{
+    font-size: clamp(1.5625rem, 0.317rem + 2.0089vw, 2.125rem);
+    /* font-size: 31px; */
+    letter-spacing: 0.2px;
+}
+.security-card-services-text p{
+    font-size: 12px;
+}
+
+
+/* Icon Resizer */
+.service-card-icon {
+    object-fit: contain;
+}
+
+/* Typography Adjustments */
+.custom-service-card .card-title, .custom-service-card-2 .card-title {
+    color: rgba(45, 45, 45, 1);
+    letter-spacing: 0.17px;
+    /* line-height: 1.3; */
+    font-size: 24px;
+}
+
+.custom-service-card .card-text, .custom-service-card-2 .card-text {
+    line-height: 15px;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.custom-service-card-2 .card-arrow-btn{
+    border: 2px solid #ffffff;
+    color: rgba(37, 36, 96, 1);
+}
+
+/* 🎯 Figma Custom Arrow Button */
+.card-arrow-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 2px solid rgba(37, 36, 96, 1); 
+    border-radius: 50%;                     
+    color: rgba(37, 36, 96, 1) !important;  
+}
+
+.card-arrow-btn span {
+    font-weight: bold;
+    display: inline-block;
+}
+
+
+
+/* Industries We Serve */
+
+
+
+
+.industries-serve-content {
+    background-color: rgba(249, 249, 249, 1);
+    color: rgba(0, 0, 0, 1);
+}
+.industries-serve-content h2{
+    color: rgba(176, 42, 48, 1);
+    font-size: 27px;
+}
+.industries-serve-content p{
+    font-size: 11px;
+}
+
+.industry-list li p{
+    font-size: 11px;
+}
+
+/* Local Presence */
+.local-presence-content {
+    background-color: rgba(68, 200, 245, 1);
+    color: rgba(0, 0, 0, 1);
+}
+.local-presence-content h2{
+    font-size: 27px;
+} 
+.local-presence-content h3{
+    font-size: 20px;
+}
+.local-presence-content p{
+    font-size: 11px;
+}
+
+
+/* Why Choose Us */
+.why-choose-us{
+    background-color: rgba(162, 162, 162, 0.43);
+    color: #000;
+}
+
+/* .why-choose-us h6{
+    font-size: 12px;
+    line-height: 22px;
+} */
+
+.why-choose-us p{
+    font-size: 11px;
+}
+
+/* Individual card layout wrapper */
+.choose-us-feature-box {
+    background-color: transparent; 
+}
+
+
+/* Image/Icon sizing inside circle */
+/* .feature-img {
+    height: auto;
+    object-fit: cover;
+} */
+
+/* Feature Description Typography */
+.choose-us-feature-box p {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #1a1a1a;
+}
+
+/* Al Afzal Collaboration */
+
+.al-afzal-collaboration-section{
+    color: rgba(255, 255, 255, 1);
+}
+
+.overlay-1{
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+.al-afzal-collaboration-content h2{
+    font-size: 30px;
+}
+.al-afzal-collaboration-content p{
+    font-size: 11px;
+}
+
+
+.overlay-2{
+    background-color: rgba(68, 200, 245, 0.9);
+}
+
+
+
+/* Card styles mimicking the image */
+.google-review-card{
+    padding: 20px;
+    background-color: #F4F4F4;
+    /* height: 100%; */
+}
+
+.google-review-card-stars i{
+    font-size: 11px;
+    background-color: color;
+}
+
+.google-profile-picture{
+    height: 42px;
+    width: 32px;
+}
+
+.google-review-card .profile-name{
+    font-size: 12px;
+}
+
+.google-review-card .year{
+    color: rgba(118, 118, 118, 1);
+    font-size: 10px;
+}
+
+.google-review-card .card-text{
+    font-size: 11px;
+}
+
+.google-review-card a{
+    font-size: 12px;
+}
+
+.my-swiper-prev-button,
+.my-swiper-next-button {
+    font-size: 40px;  
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 99; 
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+.my-swiper-prev-button {
+    left: 20px; 
+}
+
+.my-swiper-next-button {
+    right: 20px; 
+}
+
+
+.ReviewCard .swiper-wrapper {
+    transition-timing-function: linear !important;
+}
+
+@media (max-width: 992px) {
+    .my-swiper-prev-button,
+    .my-swiper-next-button {
+        display: none !important;
+    }
+}
+
+.footer-section{
+    color: white;
+}
+
+.footer-link:hover {
+    color: #ffffff !important;
+}
+
+.footer ul li{
+    font-size: 12px;
+}
+
+.footer span{
+    font-size: 10px;
+}
+
+.social-icon-btn {
+    width: 36px;
+    height: 36px;
+    background-color: #ffffff;
+    color: #000000; /* Apni website ke dark red code se change kar sakte hain */
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.footer-2 p{
+    font-size: 12px;
+}
